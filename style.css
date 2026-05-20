@@ -1,0 +1,35 @@
+.zebo{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    color: black
+
+}
+.zebo1{
+    color: palevioletred;
+    text-align: center;
+    margin-top: 50px;
+}
+.zebo3{
+    width: 400px;
+    height: 400px;
+    background-color: red;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+
+}
+.zebo4{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    color: black;
+    margin-top: 50px;
+    
+}
+.yyy{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
